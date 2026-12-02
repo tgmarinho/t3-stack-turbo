@@ -28,7 +28,7 @@
     "next": "^16.4.6",
     "react": "catalog:react18",
     "react-dom": "catalog:react18",
-    "superjson": "2.2.6",
+    "superjson": "2.2.7",
     "zod": "catalog:"
   },
   "devDependencies": {
