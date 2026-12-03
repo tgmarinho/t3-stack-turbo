@@ -540,8 +540,8 @@ importers:
         specifier: ^1.4.1
         version: 1.4.1(eslint@9.39.5(jiti@2.7.0))
       '@next/eslint-plugin-next':
-        specifier: ^16.4.6
-        version: 16.4.6(eslint@9.39.5(jiti@2.7.0))
+        specifier: ^16.5.0
+        version: 16.5.0(eslint@9.39.5(jiti@2.7.0))
       eslint-plugin-import:
         specifier: ^2.32.0
         version: 2.32.0(@typescript-eslint/parser@8.34.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.8.3))(eslint@9.39.5(jiti@2.7.0))
@@ -2765,8 +2765,8 @@ packages:
   '@next/env@16.4.6':
     resolution: {integrity: sha512-SunBjJ6t+oBtecS3dTjdVuMhUogP5wD/vrGL5EVuQYM1iS4O5ilL51HkiJ3sPjMzRHiCChvr4dbaSJbR7F3lxA==}
 
-  '@next/eslint-plugin-next@16.4.6':
-    resolution: {integrity: sha512-HdqERVOafOD8JaUSAkwf9aSu/1rsHlkN8C5GcXYBH3C/z1MxBhZFxB5rz/xqMMRiIj7r9tIv8OCLQ9JWUxCvWA==}
+  '@next/eslint-plugin-next@16.5.0':
+    resolution: {integrity: sha512-WpkNiHa3W2b04siR9xO6cqeR93bn5KKxEL8Rilm2XY5Gd6+XPM9jewGhAbXknYlnehQ87nhbTDsbkcJcYXoCtw==}
 
   '@next/swc-darwin-arm64@16.4.6':
     resolution: {integrity: sha512-kJ4VVZkley17xKaJx72QN2IBqjrj7zenCQZaUF0l9ShS/1Mt2kW4+Z5KGG6vgr3L/J562xTOizVyM1iA/u5nlg==}
@@ -11253,7 +11253,7 @@ snapshots:
 
   '@next/env@16.4.6': {}
 
-  '@next/eslint-plugin-next@16.4.6(eslint@9.39.5(jiti@2.7.0))':
+  '@next/eslint-plugin-next@16.5.0(eslint@9.39.5(jiti@2.7.0))':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@9.39.5(jiti@2.7.0))
       fast-glob: 3.3.1
@@ -15375,7 +15375,7 @@ snapshots:
   metro-source-map@0.82.1:
     dependencies:
       '@babel/traverse': 7.29.16
-      '@babel/traverse--for-generate-function-map': '@babel/traverse@7.29.16'
+      '@babel/traverse--for-generate-function-map': '@babel/traverse@7.29.17'
       '@babel/types': 7.29.15
       flow-enums-runtime: 0.0.6
       invariant: 2.2.4
