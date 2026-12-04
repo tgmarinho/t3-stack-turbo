@@ -24,7 +24,7 @@
     "@trpc/client": "catalog:",
     "@trpc/react-query": "catalog:",
     "@trpc/server": "catalog:",
-    "geist": "^1.8.2",
+    "geist": "^1.9.2",
     "next": "^16.4.6",
     "react": "catalog:react18",
     "react-dom": "catalog:react18",
