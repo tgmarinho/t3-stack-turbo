@@ -22,7 +22,7 @@
     "@auth/core": "0.41.3",
     "@auth/drizzle-adapter": "^1.11.3",
     "@t3-oss/env-nextjs": "^0.13.11",
-    "next": "^16.5.0",
+    "next": "^16.5.1",
     "next-auth": "5.0.0-beta.32",
     "react": "catalog:react18",
     "react-dom": "catalog:react18",
