@@ -8,7 +8,7 @@ catalog:
   "@trpc/client": ^11.36.15
   "@trpc/react-query": ^11.36.15
   "@trpc/server": ^11.36.15
-  eslint: ^9.39.5
+  eslint: ^10.17.0
   prettier: ^3.10.3
   tailwindcss: ^3.4.19
   typescript: ^5.9.3
