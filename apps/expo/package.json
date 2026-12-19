@@ -48,7 +48,7 @@
     "@acme/prettier-config": "workspace:*",
     "@acme/tailwind-config": "workspace:*",
     "@acme/tsconfig": "workspace:*",
-    "@babel/core": "^8.1.8",
+    "@babel/core": "^8.1.9",
     "@babel/preset-env": "^8.1.5",
     "@babel/runtime": "^8.1.8",
     "@types/babel__core": "^7.20.5",
