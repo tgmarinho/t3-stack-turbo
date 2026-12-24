@@ -31,8 +31,8 @@ catalogs:
       specifier: ^7.1.2
       version: 7.1.2
     zod:
-      specifier: ^3.25.76
-      version: 3.25.76
+      specifier: ^4.6.7
+      version: 4.6.7
   react18:
     '@types/react':
       specifier: ^19.3.4
@@ -247,7 +247,7 @@ importers:
         version: link:../../packages/validators
       '@t3-oss/env-nextjs':
         specifier: ^0.13.11
-        version: 0.13.11(typescript@7.1.2)(zod@3.25.76)
+        version: 0.13.11(typescript@7.1.2)(zod@4.6.7)
       '@tanstack/react-query':
         specifier: 'catalog:'
         version: 5.108.9(@types/react@19.3.4)(react@19.3.1)
@@ -277,7 +277,7 @@ importers:
         version: 2.2.7
       zod:
         specifier: 'catalog:'
-        version: 3.25.76
+        version: 4.6.7
     devDependencies:
       '@acme/eslint-config':
         specifier: workspace:*
@@ -338,7 +338,7 @@ importers:
         version: 2.2.7
       zod:
         specifier: 'catalog:'
-        version: 3.25.76
+        version: 4.6.7
     devDependencies:
       '@acme/eslint-config':
         specifier: workspace:*
@@ -372,7 +372,7 @@ importers:
         version: 1.11.3
       '@t3-oss/env-nextjs':
         specifier: ^0.13.11
-        version: 0.13.11(typescript@7.1.2)(zod@3.25.76)
+        version: 0.13.11(typescript@7.1.2)(zod@4.6.7)
       next:
         specifier: ^16.5.3
         version: 16.5.3(@babel/core@8.1.9)(@opentelemetry/api@1.9.0)(@types/node@22.20.8)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -387,7 +387,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       zod:
         specifier: 'catalog:'
-        version: 3.25.76
+        version: 4.6.7
     devDependencies:
       '@acme/eslint-config':
         specifier: workspace:*
@@ -418,10 +418,10 @@ importers:
         version: 0.45.4(@libsql/client-wasm@0.14.0)(@opentelemetry/api@1.9.0)(@planetscale/database@1.19.0)(@types/pg@8.11.6)(@vercel/postgres@0.10.0(utf-8-validate@6.0.4))(gel@2.0.0)(mysql2@3.11.0)(postgres@3.4.4)
       drizzle-zod:
         specifier: ^0.8.3
-        version: 0.8.3(drizzle-orm@0.45.4(@libsql/client-wasm@0.14.0)(@opentelemetry/api@1.9.0)(@planetscale/database@1.19.0)(@types/pg@8.11.6)(@vercel/postgres@0.10.0(utf-8-validate@6.0.4))(gel@2.0.0)(mysql2@3.11.0)(postgres@3.4.4))(zod@3.25.76)
+        version: 0.8.3(drizzle-orm@0.45.4(@libsql/client-wasm@0.14.0)(@opentelemetry/api@1.9.0)(@planetscale/database@1.19.0)(@types/pg@8.11.6)(@vercel/postgres@0.10.0(utf-8-validate@6.0.4))(gel@2.0.0)(mysql2@3.11.0)(postgres@3.4.4))(zod@4.6.7)
       zod:
         specifier: 'catalog:'
-        version: 3.25.76
+        version: 4.6.7
     devDependencies:
       '@acme/eslint-config':
         specifier: workspace:*
@@ -452,7 +452,7 @@ importers:
     dependencies:
       '@hookform/resolvers':
         specifier: ^7.0.27
-        version: 7.0.27(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@3.25.76)
+        version: 7.0.27(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       '@radix-ui/react-dropdown-menu':
         specifier: ^2.3.1
         version: 2.3.1(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -507,13 +507,13 @@ importers:
         version: 7.1.2
       zod:
         specifier: 'catalog:'
-        version: 3.25.76
+        version: 4.6.7
 
   packages/validators:
     dependencies:
       zod:
         specifier: 'catalog:'
-        version: 3.25.76
+        version: 4.6.7
     devDependencies:
       '@acme/eslint-config':
         specifier: workspace:*
@@ -8592,11 +8592,11 @@ packages:
     peerDependencies:
       zod: ^3.18.0
 
-  zod@3.25.64:
-    resolution: {integrity: sha512-hbP9FpSZf7pkS7hRVUrOjhwKJNyampPgtXKc3AN6DsWtoHsg2Sb4SQaS4Tcay380zSwd2VPo9G9180emBACp5g==}
-
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
+
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
 
@@ -10622,12 +10622,12 @@ snapshots:
 
   '@floating-ui/utils@0.2.7': {}
 
-  '@hookform/resolvers@7.0.27(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@3.25.76)':
+  '@hookform/resolvers@7.0.27(react-hook-form@7.94.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.94.0(@types/react@19.3.4)(react@19.3.1)
     optionalDependencies:
-      zod: 3.25.76
+      zod: 4.6.7
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -11859,17 +11859,17 @@ snapshots:
 
   '@swc/helpers@0.5.24': {}
 
-  '@t3-oss/env-core@0.13.11(typescript@7.1.2)(zod@3.25.76)':
+  '@t3-oss/env-core@0.13.11(typescript@7.1.2)(zod@4.6.7)':
     optionalDependencies:
       typescript: 7.1.2
-      zod: 3.25.76
+      zod: 4.6.7
 
-  '@t3-oss/env-nextjs@0.13.11(typescript@7.1.2)(zod@3.25.76)':
+  '@t3-oss/env-nextjs@0.13.11(typescript@7.1.2)(zod@4.6.7)':
     dependencies:
-      '@t3-oss/env-core': 0.13.11(typescript@7.1.2)(zod@3.25.76)
+      '@t3-oss/env-core': 0.13.11(typescript@7.1.2)(zod@4.6.7)
     optionalDependencies:
       typescript: 7.1.2
-      zod: 3.25.76
+      zod: 4.6.7
 
   '@tanstack/query-core@5.108.9': {}
 
@@ -13093,10 +13093,10 @@ snapshots:
       mysql2: 3.11.0
       postgres: 3.4.4
 
-  drizzle-zod@0.8.3(drizzle-orm@0.45.4(@libsql/client-wasm@0.14.0)(@opentelemetry/api@1.9.0)(@planetscale/database@1.19.0)(@types/pg@8.11.6)(@vercel/postgres@0.10.0(utf-8-validate@6.0.4))(gel@2.0.0)(mysql2@3.11.0)(postgres@3.4.4))(zod@3.25.76):
+  drizzle-zod@0.8.3(drizzle-orm@0.45.4(@libsql/client-wasm@0.14.0)(@opentelemetry/api@1.9.0)(@planetscale/database@1.19.0)(@types/pg@8.11.6)(@vercel/postgres@0.10.0(utf-8-validate@6.0.4))(gel@2.0.0)(mysql2@3.11.0)(postgres@3.4.4))(zod@4.6.7):
     dependencies:
       drizzle-orm: 0.45.4(@libsql/client-wasm@0.14.0)(@opentelemetry/api@1.9.0)(@planetscale/database@1.19.0)(@types/pg@8.11.6)(@vercel/postgres@0.10.0(utf-8-validate@6.0.4))(gel@2.0.0)(mysql2@3.11.0)(postgres@3.4.4)
-      zod: 3.25.76
+      zod: 4.6.7
 
   dunder-proto@1.0.1:
     dependencies:
@@ -13530,8 +13530,8 @@ snapshots:
       '@babel/plugin-proposal-private-methods': 7.18.6(@babel/core@7.29.20)
       eslint: 10.17.0(jiti@2.7.0)
       hermes-parser: 0.25.1
-      zod: 3.25.64
-      zod-validation-error: 3.4.0(zod@3.25.64)
+      zod: 3.25.76
+      zod-validation-error: 3.4.0(zod@3.25.76)
     transitivePeerDependencies:
       - supports-color
 
@@ -17387,10 +17387,10 @@ snapshots:
       normalize-path: 3.0.0
       readable-stream: 4.5.2
 
-  zod-validation-error@3.4.0(zod@3.25.64):
+  zod-validation-error@3.4.0(zod@3.25.76):
     dependencies:
-      zod: 3.25.64
-
-  zod@3.25.64: {}
+      zod: 3.25.76
 
   zod@3.25.76: {}
+
+  zod@4.6.7: {}
