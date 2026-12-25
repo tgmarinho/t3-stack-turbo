@@ -2,7 +2,7 @@
   "name": "create-t3-turbo",
   "private": true,
   "engines": {
-    "node": ">=22.24.0"
+    "node": ">=26.15.1"
   },
   "packageManager": "pnpm@10.34.10",
   "scripts": {
